@@ -58,3 +58,23 @@ Verify return code: 0 (ok)
 ---
 ```
 
+## New container, but same issue
+
+```
+ctfuser@ctfserver:/opt/stacks/CTFd-dev/ctfd_source/CTFd/conf/frp$ curl -Iv https://6e27f0fc-0f6f-42dd-b4a2-19fa718760e9.ctf-challenges.auppstaging.com
+* Host 6e27f0fc-0f6f-42dd-b4a2-19fa718760e9.ctf-challenges.auppstaging.com:443 was resolved.
+* IPv6: 2606:4700:3037::ac43:dae7, 2606:4700:3033::6815:2371
+* IPv4: 172.67.218.231, 104.21.35.113
+*   Trying 172.67.218.231:443...
+* Connected to 6e27f0fc-0f6f-42dd-b4a2-19fa718760e9.ctf-challenges.auppstaging.com (172.67.218.231) port 443
+* ALPN: curl offers h2,http/1.1
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+*  CAfile: /etc/ssl/certs/ca-certificates.crt
+*  CApath: /etc/ssl/certs
+* TLSv1.3 (IN), TLS alert, handshake failure (552):
+* OpenSSL/3.0.13: error:0A000410:SSL routines::sslv3 alert handshake failure
+* Closing connection
+curl: (35) OpenSSL/3.0.13: error:0A000410:SSL routines::sslv3 alert handshake failure
+```
+
+
