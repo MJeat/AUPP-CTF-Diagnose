@@ -1,3 +1,4 @@
+```
 ctfuser@ctfserver:/opt/stacks/CTFd-dev$ dig 6e27f0fc-0f6f-42dd-b4a2-19fa718760e9.ctf-challenges.auppstaging.com 
 
 ; <<>> DiG 9.18.39-0ubuntu0.24.04.5-Ubuntu <<>> 6e27f0fc-0f6f-42dd-b4a2-19fa718760e9.ctf-challenges.auppstaging.com
@@ -55,3 +56,5 @@ No ALPN negotiated
 Early data was not sent
 Verify return code: 0 (ok)
 ---
+```
+
